@@ -1,1 +1,1 @@
-# -recipe-finder
+# recipe-finder
